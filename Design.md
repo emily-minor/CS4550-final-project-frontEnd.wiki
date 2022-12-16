@@ -6,4 +6,4 @@ UML Diagram
 
 
 Data Diagram
-![Cat Lovers Data Diagram](https://user-images.githubusercontent.com/79341967/208129891-f0f398da-458b-4caa-b5fd-582c165dfeac.png)
+![Cat Lovers Data Diagram (1)](https://user-images.githubusercontent.com/79341967/208130117-0513fa60-438b-4e98-a3f2-5b0f0917fef4.png)
